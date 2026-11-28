@@ -17,4 +17,8 @@
 |  |
 | ------- |
 | [2747-count-zero-request-servers](https://github.com/Amit-232005/Leetcode-Problems/tree/master/2747-count-zero-request-servers) |
+## Graph Theory
+|  |
+| ------- |
+| [1615-maximal-network-rank](https://github.com/Amit-232005/Leetcode-Problems/tree/master/1615-maximal-network-rank) |
 <!---LeetCode Topics End-->
